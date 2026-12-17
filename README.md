@@ -14,7 +14,7 @@
 - 🔭 Currently working on [GSD-Qdrant-Knowledge](https://github.com/gianlorenzomungiovino/GSD-Qdrant-Knowledge), exploring how project knowledge, code, and documentation can be automatically indexed and retrieved across development workflows
 - 💬 Interested in **local AI infrastructure, agentic systems, RAG, enterprise memory, and full-stack engineering**
 - ⚡ Fun fact: I'm a musician and sound designer!
-  <br><br>
+<br>
 
 ### 🛠️ Tech Stack
 
@@ -70,7 +70,7 @@
 <td style="border: none; padding: 0;"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gianlorenzomungiovino&theme=github" width="600" alt="GitHub profile summary"/></td>
 <td style="border: none; padding: 0;"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gianlorenzomungiovino&theme=github" height="170" alt="GitHub stats"/></td>
 </tr></table>
-<br><br>
+<br>
 
 <div align="center">
 
