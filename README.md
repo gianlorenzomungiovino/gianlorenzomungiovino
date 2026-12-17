@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:111827,100:312e81&height=150&section=header&animation=fadeIn&fontAlign=50&fontAlignY=50&fontSize=36&fontColor=ffffff&text=Gianlorenzo%20Mungiovino" />
+<img src="./assets/banner.svg" width="900" alt="Gianlorenzo Mungiovino — AI Systems Engineer" />
 
 <h2>AI SYSTEMS ENGINEER</h2>
 <p><i>LLMs&nbsp;&nbsp;·&nbsp;&nbsp;Local AI&nbsp;&nbsp;·&nbsp;&nbsp;Full-Stack Development</i></p>
