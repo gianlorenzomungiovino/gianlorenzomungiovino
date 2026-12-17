@@ -29,10 +29,10 @@
   <img src="./assets/model-context-protocol-logo-png_seeklogo-653256.png" width="40" height="40" alt="Model Context Protocol"/>
 </a>
 <a href="https://github.com/open-gsd/gsd-pi" target="_blank" rel="noreferrer">
-  <img src="./assets/open%20gsd-logo.png" width="40" height="40" alt="GSD"/>
+  <img src="./assets/gsd-logo.png" width="40" height="40" alt="GSD"/>
 </a>
 <a href="https://github.com/anthropics/claude-code" target="_blank" rel="noreferrer">
-  <img src="./assets/claude-ai-logo-rounded-hd-free-png.webp" width="40" height="40" alt="Claude Code"/>
+  <img src="./assets/claude-logo.png" width="40" height="40" alt="Claude Code"/>
 </a>
 <a href="https://www.langchain.com/langgraph" target="_blank" rel="noreferrer">
   <img src="./assets/langchain-logo.png" width="40" height="40" alt="LangGraph"/>
