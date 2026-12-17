@@ -23,7 +23,7 @@
   <img src="./assets/llama.cpp-icon.svg" width="40" height="40" alt="llama.cpp"/>
 </a>
 <a href="https://qdrant.tech/" target="_blank" rel="noreferrer">
-  <img src="./assets/qdrant-icon.png" width="36" height="36" alt="Qdrant"/>
+  <img src="./assets/qdrant-icon.png" width="40" height="40" alt="Qdrant"/>
 </a>
 <a href="https://modelcontextprotocol.io/" target="_blank" rel="noreferrer">
   <img src="./assets/model-context-protocol-logo-png_seeklogo-653256.png" width="40" height="40" alt="Model Context Protocol"/>
@@ -34,35 +34,32 @@
 <a href="https://github.com/anthropics/claude-code" target="_blank" rel="noreferrer">
   <img src="./assets/claude-ai-logo-rounded-hd-free-png.webp" width="40" height="40" alt="Claude Code"/>
 </a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40" alt="HTML5"/>
+<a href="https://www.langchain.com/langgraph" target="_blank" rel="noreferrer">
+  <img src="./assets/langchain-logo.png" width="40" height="40" alt="LangGraph"/>
 </a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40" alt="CSS3"/>
+<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI"/>
 </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+<a href="https://www.python.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
 </a>
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/>
 </a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+</a>
 <a href="https://react.dev/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40" alt="React"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" alt="React"/>
 </a>
 <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js"/>
 </a>
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40" height="40" alt="Express"/>
-</a>
 <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40" alt="PostgreSQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL"/>
 </a>
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
-</a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40" alt="Git"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
 </a>
 </div>
 <br>
@@ -70,8 +67,8 @@
 ### 📊 GitHub Activity
 
 <table style="width: 100%; border-collapse: collapse; border-spacing: 0;" border="0" cellpadding="0" cellspacing="0"><tr>
-<td style="border: none; padding: 0;"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gianlorenzomungiovino&theme=github" width="600"/></td>
-<td style="border: none; padding: 0;"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gianlorenzomungiovino&theme=github" height="170"/></td>
+<td style="border: none; padding: 0;"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gianlorenzomungiovino&theme=github" width="600" alt="GitHub profile summary"/></td>
+<td style="border: none; padding: 0;"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gianlorenzomungiovino&theme=github" height="170" alt="GitHub stats"/></td>
 </tr></table>
 <br><br>
 
