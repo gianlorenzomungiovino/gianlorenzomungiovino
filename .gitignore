@@ -8,6 +8,9 @@
 .DS_Store
 Thumbs.db
 
+# Local pre-push preview artifact (regenerate: node scripts/build-preview.mjs)
+preview.html
+
 # ── GSD baseline (auto-generated) ──
 .gsd
 .gsd-worktrees/
